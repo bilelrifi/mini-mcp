@@ -1,0 +1,4 @@
+[
+  { "id": 101, "customer": "Alice", "item": "Laptop", "quantity": 1 },
+  { "id": 102, "customer": "Bob", "item": "Keyboard", "quantity": 2 }
+]

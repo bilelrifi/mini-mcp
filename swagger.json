@@ -1,0 +1,35 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Mini MCP Server",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/inventory": {
+      "get": {
+        "summary": "Get inventory",
+        "responses": { "200": { "description": "OK" } }
+      }
+    },
+    "/api/orders": {
+      "get": {
+        "summary": "Get orders",
+        "responses": { "200": { "description": "OK" } }
+      }
+    },
+    "/api/ask-ai": {
+      "post": {
+        "summary": "Ask the AI with ERP context",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "type": "object", "properties": { "question": { "type": "string" } } }
+            }
+          }
+        },
+        "responses": { "200": { "description": "AI Answer" } }
+      }
+    }
+  }
+}
